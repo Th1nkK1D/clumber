@@ -42,7 +42,7 @@ If staffing says inline, implement it yourself following the rules and finish st
 
 Send it a brief covering:
 - The plan file path and which milestone section to read, plus the Notes of earlier milestones.
-- Any skills it should load before writing code (project-specific tooling skills, if any).
+- Any skills it should load before writing code (project-specific tooling skills, if any), plus `tidy-up`: follow its comment, shortcut and test rules while writing, not only at the end.
 - Rules: keep it simple, no unrequested abstractions/deps; work on the current branch; **don't commit**; long-running processes (dev server, etc.) run in their own pane/session if the environment supports one, closed when done; if blocked by missing credentials or external input, stub it and note it — stop and ask only if the decision changes scope.
 - What to do when finished: verify every "Done when" item itself, tick checkboxes, fill in the existing `Notes (M<N>):` placeholder under the milestone (decisions/deviations/deferred items, the exact verification commands run), then reply with a short summary.
 
@@ -70,7 +70,7 @@ At most 2 review-and-fix rounds. Anything still open after that goes into `Notes
 
 ## 4. Gate and commit
 
-Once review is clean, or the 2 rounds are used up and remaining gaps are logged: run `tidy-up` on the milestone's diff (relay it to the implementer if there is one, rather than editing yourself), then re-run `prove`'s checks against the settled state — but only if anything changed since your last `prove` in step 2; skip the repeat if round 1 was already clean and fix-free.
+Once review is clean, or the 2 rounds are used up and remaining gaps are logged: run `tidy-up` on the milestone's diff yourself, or via a fresh agent when you'd rather not spend your own context (never the implementer: it wrote the comments and tests, so it keeps them), then re-run `prove`'s checks against the settled state — but only if anything changed since your last `prove` in step 2; skip the repeat if round 1 was already clean and fix-free.
 
 Before committing, also reread the milestone's `Notes (M<N>):` entry: it was written before the fix rounds, so prune anything the fixes made stale (a deviation that got fixed, a deferred item that got done) and cut anything low-value (restating the checklist, excess narration). Keep what a future resuming session would actually need.
 
