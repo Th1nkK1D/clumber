@@ -4,7 +4,7 @@ Rules for working on this repo (the `clumber` plugin itself)
 
 ## Naming
 
-- Skill directory names and frontmatter `name` are kebab-case, action-named (what it does: `tidy-up`, `peer-review`, `run-milestone`), never a bare tool name (`walkthrough-diff`, not `codiff`) and never run-together (`peer-review`, not `peerreview`).
+- Skill directory names and frontmatter `name` are kebab-case, action-named (what it does: `tidy-up`, `peer-review`, `run-milestone`), never a bare tool name (`walkthrough-review`, not `codiff`) and never run-together (`peer-review`, not `peerreview`).
 
 ## README
 
