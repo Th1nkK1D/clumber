@@ -15,7 +15,7 @@ Only move to writing once the goal, scope and key decisions are settled enough t
 
 ## 1. Research before deciding
 
-When the user names a specific tool, library, platform or technique, don't take its fit on faith (yours or theirs) — research it before it becomes a Decision. Check its actual current capabilities, version, known limitations and gotchas (docs, changelog, issue tracker), not what you remember about it. Dispatch this to an agent/fork when it's non-trivial, so the research doesn't crowd out the planning itself.
+When the user names a specific tool, library, platform or technique, don't take its fit on faith (yours or theirs) — research it before it becomes a Decision. Check its actual current capabilities, version, known limitations and gotchas (docs, changelog, issue tracker), not what you remember about it. Dispatch this to a separate agent, if you can, when it's non-trivial, so the research doesn't crowd out the planning itself.
 
 This feeds two sections below: real findings go in **Facts gathered**, and the resulting choice (plus the tradeoff that made it) goes in **Decisions**. If research reveals the named tool doesn't actually fit, surface that to the user rather than quietly planning around it.
 

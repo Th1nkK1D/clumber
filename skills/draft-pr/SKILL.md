@@ -33,7 +33,7 @@ Never force-push, and never push to the default branch.
 
 ## 4. Screenshots
 
-If the change is visible (UI, rendered output, CLI/TUI output) or the template/rules ask for them, prepare screenshots: run the app and capture before/after into the session scratchpad directory (use the `run` skill or agent-browser). Name files meaningfully and keep them all in one folder. Skip this for changes with nothing to see.
+If the change is visible (UI, rendered output, CLI/TUI output) or the template/rules ask for them, prepare screenshots: run the app and capture before/after into a temporary directory outside the repo (use whatever app- or browser-driving tool you have, e.g. agent-browser). Name files meaningfully and keep them all in one folder. Skip this for changes with nothing to see.
 
 ## 5. Draft
 

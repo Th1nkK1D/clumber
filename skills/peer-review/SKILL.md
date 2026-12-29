@@ -1,6 +1,6 @@
 ---
 name: peer-review
-description: Get an independent review of the current changes (or a given scope) from a fresh subagent, then fix what's worth fixing. Use before a commit/PR, or when the user asks for a review, second opinion, or peer review.
+description: Get an independent review of the current changes (or a given scope) from a fresh agent, then fix what's worth fixing. Use before a commit/PR, or when the user asks for a review, second opinion, or peer review.
 ---
 
 # peer-review
@@ -17,8 +17,9 @@ Default: the current diff/changes. Use a different scope only if the user names 
 
 ## 3. Dispatch the review
 
-Launch a **fresh** subagent (not a fork — it must have no prior exposure to your own reasoning) with the Agent tool.
-- Model: `opus`, unless the user specifies another.
+Launch a **fresh** agent (not a fork or a resumed session — it must have no prior exposure to your own reasoning): with your subagent tool if you have one, otherwise a separate run of your agent CLI in non-interactive mode (e.g. `claude -p`, `pi -p`).
+- Model: the strongest one available (e.g. `opus` on Claude), unless the user specifies another.
+- Tell it to report only, not edit.
 - Give it full context since it starts blank: the stated goal, the scope, relevant file paths, and what to check (correctness, fit to the goal, simplicity/over-engineering, missed edge cases). Ask it to report concrete findings, not a vibe check.
 
 ## 4. Triage feedback

@@ -15,7 +15,7 @@ Also read the project itself for how it's built and run: `README`, `AGENTS.md`/`
 
 ## 2. Set up
 
-Match the reported environment as closely as you can: check out the reported version/commit (in a separate worktree or the scratchpad, not over the user's working tree), same dependency versions, config, flags, and input data. Build fixtures in the session scratchpad. Where you can't match something (other OS, hardware, private data), say so and use the nearest stand-in.
+Match the reported environment as closely as you can: check out the reported version/commit (in a separate worktree or a temporary directory, not over the user's working tree), same dependency versions, config, flags, and input data. Build fixtures in a temporary directory outside the repo. Where you can't match something (other OS, hardware, private data), say so and use the nearest stand-in.
 
 Fall back to the project's documented setup and defaults for whatever the report leaves out (if no version is given, use the one current when the issue was filed, or HEAD if unclear). List every such assumption so the report can state it.
 

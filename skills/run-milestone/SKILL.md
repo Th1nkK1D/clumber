@@ -20,7 +20,7 @@ Read the milestone's `Complexity:` line (treat a missing one as medium) and choo
 | Complexity | Implementer | Reviewer |
 |---|---|---|
 | low | you, inline | none: your own `prove` plus a read of the diff |
-| medium | dispatched agent | none: your own `prove` plus a read of the diff against the `ponytail-review` rubric |
+| medium | dispatched agent | none: your own `prove` plus a read of the diff against the `ponytail-review` rubric, if available |
 | high | dispatched agent | fresh reviewer agent |
 
 These are defaults, not rules: upgrade (e.g. dispatch a reviewer for a medium milestone touching security-sensitive code) when your read of the actual work says the estimate was low, and note any override and why in `Notes`. Don't downgrade a high milestone. Where the steps below say "the implementer" or "the reviewer agent" and that role is you, do it yourself and skip the dispatch and brief.
@@ -31,10 +31,11 @@ Implementer and reviewer each need their own agent with no shared context, and y
 
 1. **A pane/session control skill, if one is loaded** (e.g. a `kero` skill when running inside Kero, or any other agent-control-pane skill this environment provides) — check the available skills list first. These make the agent visible in its own pane so the user can watch or step in, which is preferable when available. Read its output by reading the pane; send follow-ups by typing into it.
 2. **A subagent tool** (e.g. the `Agent` tool with a fresh, non-fork subagent type), used when no pane-control skill is available. Read its result from the final report; send follow-ups by resuming the same subagent (not a new one).
+3. **A non-interactive run of your agent CLI** (e.g. `claude -p`, `pi -p`), used when you have neither. Read its result from the output; send follow-ups by resuming that same session.
 
 Whichever method you use, each dispatched agent must start fresh (no memory of your own reasoning) and needs the full brief below — it can't infer context the way a fork would.
 
-To close a leftover session found during the resume check: a pane skill's own close/list command; a subagent has nothing to close, unless it's still running and the tooling offers a way to stop it.
+To close a leftover session found during the resume check: a pane skill's own close/list command; a subagent or non-interactive run has nothing to close, unless it's still running and the tooling offers a way to stop it.
 
 ## 1. Implement
 
