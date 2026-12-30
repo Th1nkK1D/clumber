@@ -13,7 +13,7 @@ Personal agent skills, packaged as a Claude Code plugin and installable in pi. S
 - [`peer-review`](skills/peer-review/SKILL.md) — get an independent review from a fresh agent, triage findings, fix what's worth fixing.
 - [`walkthrough-review`](skills/walkthrough-review/SKILL.md) — open a diff in codiff's walkthrough mode with test cases and a local URL to try it, then fold your review changes into the commit, including milestone-by-milestone.
 - [`draft-pr`](skills/draft-pr/SKILL.md) — read a project's contribution rules, do what's missing (branch, fixes, commit, push to a fork if needed), and draft the PR plus a link for you to review and post.
-- [`setup-statusline`](skills/setup-statusline/SKILL.md) — install the status line (model, context, 5h/7d rate limits, cost) into your Claude Code settings (Claude Code only).
+- [`setup-statusline`](skills/setup-statusline/SKILL.md) — install the status line into Claude Code (model, context, 5h/7d rate limits, cost) or the footer into pi (model, context, cost, cache hit rate, tok/s).
 - [`handoff-prompt`](skills/handoff-prompt/SKILL.md) — write a copy-paste prompt that hands the current work to another agent with all needed context.
 
 ## Install
